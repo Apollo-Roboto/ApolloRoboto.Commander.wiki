@@ -1,4 +1,4 @@
-This is still a work in progress.
+⚠ **This command line interface is still a work in progress.** ⚠
 
 Download on the [Nuget Gallery](https://www.nuget.org/packages/ARCommander/)
 
@@ -38,6 +38,10 @@ namespace App
 }
 ```
 
+```powershell
+app ./out.xml --output xml
+```
+
 # Supported types
 - String
 - Boolean
@@ -53,3 +57,23 @@ namespace App
 - UInt16 *(ushort)*
 - UInt32 *(uint)*
 - UInt64 *(ulong)*
+
+# Parameters
+
+A parameter is represented in the command line with hyphens (`-` or `--`) followed by the argument's name
+
+For example: `app --output xml`, where `output` is the argument name and `xml` the value. The shortcut `-o` can also be used instead.
+```c#
+[Parameter("output", 'o', Help="Output format")]
+public SupportedOutput Output = SupportedOutput.JSON;
+```
+
+# Positionals
+
+A poistional is an argument at position.
+
+For example: `app ./out.xml`, where `./out.xml` is at position zero.
+```c#
+[Positional("path", 0, Required=true)]
+public string Path;
+```
