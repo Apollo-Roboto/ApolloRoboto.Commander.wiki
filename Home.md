@@ -4,7 +4,7 @@ Download on the [Nuget Gallery](https://www.nuget.org/packages/ARCommander/)
 
 ---
 
-How to use:
+# How to use:
 
 ```C#
 using System;
@@ -37,3 +37,19 @@ namespace App
 	}
 }
 ```
+
+# Supported types
+- String
+- Boolean
+- Char
+- Decimal
+- Double
+- Single *(float)*
+- Byte
+- DateTime
+- Int16 *(short)*
+- Int32 *(int, enum)*
+- Int64 *(long)*
+- UInt16 *(ushort)*
+- UInt32 *(uint)*
+- UInt64 *(ulong)*
