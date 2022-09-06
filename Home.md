@@ -8,7 +8,7 @@ Download on the [Nuget Gallery](https://www.nuget.org/packages/ARCommander/)
 
 ```C#
 using System;
-using ARCommander;
+using ApolloRoboto.Commander;
 
 namespace App
 {
